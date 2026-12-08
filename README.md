@@ -26,8 +26,9 @@ where [shipit](https://github.com/KodimTech/shipit) begins.
 Then shipit takes over: it picks the template and scaffolds the code (planned —
 shipit has no `scaffold` skill yet), runs `init`, and executes the tickets.
 
-Documents are written under `.shipit/product/` in the target repository, where
-shipit already looks for them.
+Documents are written in the target repository where shipit already looks for
+them: the PRD at `.shipit/product/prd.md`, the MVP cut at `.shipit/product/mvp.md`
+and the tech design at `.shipit/tech-design.md`.
 
 ## Skills
 
