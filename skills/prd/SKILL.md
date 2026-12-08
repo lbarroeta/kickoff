@@ -19,6 +19,8 @@ to find out what to answer.
   package manifest such as `package.json`, `Gemfile`, `pyproject.toml`,
   `go.mod`) → stop in one line: this skill is for new projects; for an existing
   app run `/shipit:product-discovery`, which reads the code first.
+- `../../references/senior-pm.md` — owns the stance: how answers are weighed
+  and how requirements are written.
 - `../../references/product-context.md` — owns the file set, language and IDs.
 - `references/interview-protocol.md` — owns the interview: one question per
   turn, the ground it must cover, and what to propose instead of ask.
@@ -29,7 +31,7 @@ to find out what to answer.
 
 - Product only. No models, tables, libraries or architecture. Implementation
   ideas the user raises go to the template's `Technical notes` section.
-- Stories are candidates. This skill never decides what enters the MVP.
+- Requirements are candidates. This skill never decides what enters the MVP.
 - The chat and the PRD follow the language the user is writing in.
 - Save `.shipit/product/prd.md` after each stretch of the interview, not only at
   the end; create `.shipit/product/` if missing. Gaps stay visible as open

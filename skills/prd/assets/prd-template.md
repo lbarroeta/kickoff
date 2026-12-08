@@ -29,14 +29,18 @@ Goal: {{one sentence, falsifiable}}
 
 Mark each metric `proposed` until the user confirms it.
 
-## 4. User stories (candidates)
+## 4. Functional requirements (candidates)
 
-Group by capability. Number stories H1, H2… and each story's ACs AC1, AC2…; never
-renumber, later skills reference them.
+Group by capability. Number requirements H1, H2… and each one's acceptance
+criteria AC1, AC2…; never renumber, later skills reference them. The `H` prefix
+is the one shipit reads.
+
+State what the product does, observable from outside. Name a role only when
+there is more than one and the requirement differs by role.
 
 ### {{Capability}}
 
-**H1. As a {{role}} I want {{action}} so that {{outcome}}.**
+**H1. {{What the product does, in one sentence.}}**
 - AC1: {{verifiable by a tester, pass/fail}}
 - AC2:
 
