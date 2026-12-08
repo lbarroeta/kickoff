@@ -63,4 +63,4 @@ contract, and executes the tickets kickoff filed.
 
 ## License
 
-Apache License 2.0. See `LICENSE`.
+MIT. See `LICENSE`.
